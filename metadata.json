@@ -1,0 +1,6 @@
+{
+  "name": "SonicTube Studio",
+  "description": "A mobile-first, dark-themed music-only video and audio player PWA with YouTube Data API v3 filtering, smart queue auto-next, Media Session lock-screen controls, and IndexedDB offline local playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
